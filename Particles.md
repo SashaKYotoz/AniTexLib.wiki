@@ -1,0 +1,12 @@
+# AniTexLibRegs.Particles
+
+----
+
+AniTexLib adds 5 brand new ParticleType:
+1. SPARK_LIKE_PARTICLE
+2. WISP_LIKE_PARTICLE
+3. WAVE_LIKE_PARTICLE
+4. CIRCLE_LIKE_PARTICLE
+5. CUBE_LIKE_PARTICLE
+
+---
